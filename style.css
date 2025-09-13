@@ -1,0 +1,127 @@
+
+body {
+  margin: 0;
+  padding: 0;    
+  color:black;
+  text-align: center;
+}
+
+
+.head {
+  width: 200px;
+  height: 150px;
+  border-radius: 200px 200px 0 0;
+  margin: 40px auto 10px auto;
+  background-color: violet;  
+  display: flex;
+  justify-content: space-evenly;
+  align-items: flex-end;
+}
+
+.eye {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color:white;  
+  margin-bottom: 20px;
+}
+
+.upper_body {
+  width: 300px;
+  height: 200px;
+  display: flex;
+  justify-content: space-evenly;
+  margin: auto;
+}
+
+.torso {
+  width: 210px;
+  height: 200px;
+  background-color: violet;
+}
+
+.arm {
+  width: 40px;
+  height: 120px;
+  border-radius: 100px;
+  background-color: violet;
+}
+
+.lower_body {
+  width: 215px;
+  height: 200px;
+  display: flex;
+  justify-content: space-evenly;
+  margin: auto;
+}
+
+.leg {
+  width: 40px;
+  height: 120px;
+  border-radius: 0 0 100px 100px;
+  background-color: violet;
+}
+
+
+@keyframes headbop {
+  0%, 50%, 100% { transform: translateY(0); }
+  25%, 75% { transform: translateY(12px); }
+}
+
+@keyframes torso_twist {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(12deg); }
+  50% { transform: rotate(0deg); }
+  75% { transform: rotate(-12deg); }
+  100% { transform: rotate(0deg); }
+}
+
+@keyframes arm_wave {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(40deg); }
+  50% { transform: rotate(0deg); }
+  75% { transform: rotate(-40deg); }
+  100% { transform: rotate(0deg); }
+}
+
+@keyframes leg_step {
+  0% { transform: rotate(0deg); }
+  50% { transform: rotate(18deg); }
+  100% { transform: rotate(0deg); }
+}
+
+@keyframes leg_step_opposite {
+  0% { transform: rotate(0deg); }
+  50% { transform: rotate(-18deg); }
+  100% { transform: rotate(0deg); }
+}
+
+
+.android:hover .head {
+  animation: headbop 1s infinite;
+}
+
+.android:hover .torso {
+  animation: torso_twist 1s infinite;
+  transform-origin: center;
+}
+
+.android:hover .left_arm {
+  animation: arm_wave 1s infinite;
+  transform-origin: top center;
+}
+
+.android:hover .right_arm {
+  animation: arm_wave 1s infinite reverse;
+  transform-origin: top center;
+}
+
+.android:hover .left_leg {
+  animation: leg_step 1s infinite;
+  transform-origin: top center;
+}
+
+.android:hover .right_leg {
+  animation: leg_step_opposite 1s infinite;
+  transform-origin: top center;
+}
